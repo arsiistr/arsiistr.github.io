@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; script-src 'self' 'sha256-yI1AYgt5NYTyo0mRG1T9jDzT/HzxgcS3Rp0jthLKJ4U='; style-src 'self'; form-action https://t.me"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arseniy Repin — Motion Designer &amp; 3D Artist</title><meta name="description" content="Arseniy Repin’s portfolio. Showreel 2025, commercials, 2D and 3D work for brands, digital products and exhibition screens.">
+<link rel="canonical" href="https://arsiistr.github.io/en/">
+<link rel="alternate" hreflang="ru" href="https://arsiistr.github.io/">
+<link rel="alternate" hreflang="en" href="https://arsiistr.github.io/en/">
+<meta property="og:title" content="Arseniy Repin — Motion Designer &amp; 3D Artist"><meta property="og:description" content="Arseniy Repin’s portfolio. Showreel 2025, commercials, 2D and 3D work for brands, digital products and exhibition screens.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://arsiistr.github.io/en/"><meta property="og:image" content="https://arsiistr.github.io/images/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/icon.svg">
+<link rel="preload" href="/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/unbounded-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=6.2">
+<script src="/site.js?v=6.2" defer></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","name":"Arseniy Repin — Motion Designer & 3D Artist","url":"https://arsiistr.github.io/en/","image":"https://arsiistr.github.io/images/og-image.jpg","description":"Arseniy Repin’s portfolio. Showreel 2025, commercials, 2D and 3D work for brands, digital products and exhibition screens.","mainEntity":{"@type":"Person","name":"Arseniy Repin","jobTitle":"Motion designer"}}</script>
+</head><body>
+<div class="preloader" hidden aria-hidden="true"><span class="preloader-count">0</span></div><script>// This short, build-time embedded script runs before the first screen is painted.
+(() => {
+  const page = document.documentElement
+  const screen = document.querySelector('.preloader')
+  const digits = screen.querySelector('.preloader-count')
+  const pref = matchMedia('(prefers-reduced-motion: reduce)')
+  const kind = performance.getEntriesByType('navigation')[0]?.type
+  const internal = document.referrer.startsWith(location.origin + '/')
+  if (pref.matches || location.hash || kind === 'back_forward' ||
+      (internal && kind !== 'reload') || document.hidden) {
+    screen.remove()
+    return
+  }
+
+  let raf, timer, finished = false
+  let last = 0
+  const start = performance.now()
+  const cancel = new AbortController()
+  const listen = {signal: cancel.signal, passive: true}
+  function done(skip) {
+    if (finished) return
+    finished = true
+    cancel.abort()
+    cancelAnimationFrame(raf)
+    clearTimeout(timer)
+    page.classList.remove('intro-active')
+    if (skip) {
+      page.classList.add('intro-skipped')
+      screen.remove()
+    } else {
+      screen.classList.add('leaving')
+      setTimeout(() => screen.remove(), 215)
+    }
+  }
+  const skip = () => done(true)
+  for (const event of ['pointerdown','keydown','wheel','touchstart','focusin','scroll','pagehide','hashchange']) {
+    window.addEventListener(event,skip,listen)
+  }
+  pref.addEventListener('change',skip,listen)
+  document.addEventListener('visibilitychange',skip,listen)
+  window.addEventListener('pageshow', event => { if(event.persisted) skip() },listen)
+  timer = setTimeout(skip, 1100)
+  page.classList.add('intro-active')
+  screen.hidden = false
+
+  // The original uses a plain numeric title. Keep its cadence independent of network speed.
+  const numbers = [0, 7, 16, 23, 35, 40, 54, 62, 70, 81, 87, 94, 100]
+  function update(now) {
+    if (finished) return
+    const elapsed = Math.max(0,now-start)
+    const index = Math.min(numbers.length-1,Math.floor(elapsed/40))
+    if (index!==last) {
+      last=index
+      digits.textContent=String(numbers[index])
+    }
+    if (elapsed>=550) done(false)
+    else raf=requestAnimationFrame(update)
+  }
+  raf = requestAnimationFrame(update)
+})()</script>
+<a href="/en/#work" class="skip-link">Skip to work</a>
+  <header class="header">
+    <a class="logo" href="/en/">arsiistr<span class="dot">.</span>mov</a>
+    <nav class="nav" id="menu" aria-label="Main navigation">
+      <a class="nav-link" href="/en/#work">Work</a>
+<a class="nav-link" href="/en/#about">About</a>
+<a class="nav-link" href="/en/#process">Process</a>
+<a class="nav-link" href="/en/#contact">Contact</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Язык / Language">
+        <a href="/" hreflang="ru" lang="ru">RU</a>
+<a href="/en/" hreflang="en" lang="en" aria-current="page">EN</a>
+      </div>
+      <a class="header-cta" href="/en/#contact">Start a project</a>
+      <button class="burger" id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+<main>
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <video id="cover" muted loop playsinline preload="none" tabindex="-1" poster="/images/showreel-cover.webp?v=2025" src="/videos/hero-loop.mp4?v=2025"></video>
+      <div class="glow"></div><div class="noise"></div>
+    </div>
+    <div class="hero-inner">
+      <p class="hero-tag">Motion Designer &amp; 3D Artist</p>
+      <h1 class="hero-title"><span>ARSENIY</span> <span>REPIN</span></h1>
+      <p class="hero-sub">I create commercials and motion design for brands and large screens, combining 2D, 3D and AI in a single film.</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">View work</a>
+        <a href="/en/work/showreel-2025.html" class="btn btn-play watch"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M2 1L13 7 2 13Z"/></svg> Watch showreel</a>
+        <a href="/cv-en.pdf?v=6.2" class="btn btn-ghost" download>Download CV</a>
+      </div>
+      <p class="hero-status"><i class="pulse"></i>Available for projects and team roles · Remote, UTC+3</p>
+    </div>
+    <button class="pause paused" aria-label="Play background" hidden></button>
+  </section>
+  <dialog id="reel-dialog" closedby="any" aria-label="Showreel 2025"><button class="close" commandfor="reel-dialog" command="close" aria-label="Close">×</button><video controls playsinline preload="none" poster="/images/reel.webp?v=2025" src="/videos/showreel.mp4"></video></dialog>
+  <section class="stats" id="stats" aria-label="Key figures">
+  <div class="stat"><div class="stat-value"><span class="stat-num" data-count="5">5</span><span class="stat-plus">+</span></div><p>years in motion design</p></div>
+<div class="stat"><div class="stat-value"><span class="stat-num" data-count="40">40</span><span class="stat-plus">+</span></div><p>projects delivered</p></div>
+<div class="stat"><div class="stat-value"><span class="stat-num" data-count="30">30</span><span class="stat-plus">M+</span></div><p>views across films I worked on</p></div>
+<div class="stat"><div class="stat-value"><span class="stat-num" data-count="16">16</span><span class="stat-plus">+</span></div><p>clients & brands</p></div>
+  </section>
+  <section class="work" id="work">
+    <div class="section-head"><h2 class="section-title">Selected <span class="italic">work</span></h2></div>
+    <div class="work-filters" role="group" aria-label="Filter projects">
+      <button class="filter-btn" data-filter="" aria-pressed="true">All</button>
+<button class="filter-btn" data-filter="3D" aria-pressed="false">3D</button>
+<button class="filter-btn" data-filter="2D" aria-pressed="false">2D</button>
+<button class="filter-btn" data-filter="AI" aria-pressed="false">AI</button>
+<button class="filter-btn" data-filter="UI-motion" aria-pressed="false">UI Motion</button>
+<button class="filter-btn" data-filter="LED" aria-pressed="false">Screens</button>
+    </div>
+    <div class="work-grid"><a class="work-card" href="/en/work/showreel-2025.html" data-project="showreel-2025" data-tags="3D 2D Branding">
+   <img loading="lazy" src="/images/reel.webp?v=2025" alt="">
+   <video loop muted playsinline preload="none" tabindex="-1" aria-hidden="true" src="/videos/preview/showreel.mp4"></video>
+   <div class="work-overlay"><span class="duration">00:47</span><div class="work-tags"><span class="work-tag">3D</span>
+<span class="work-tag">2D</span>
+<span class="work-tag">Branding</span></div>
+     <strong class="work-name">Showreel 2025</strong>
+     <span class="work-meta">My best work of 2025, free of NDAs</span>
+   </div>
+  </a>
+<a class="work-card" href="/en/work/forma-rebrand.html" data-featured data-project="forma-rebrand" data-tags="3D 2D Logo">
+   <img loading="lazy" src="/images/poster-forma-director.webp" alt="">
+   <video loop muted playsinline preload="none" tabindex="-1" aria-hidden="true" src="/videos/preview/forma-director.mp4"></video>
+   <div class="work-overlay"><span class="duration">5 videos</span><div class="work-tags"><span class="work-tag">3D</span>
+<span class="work-tag">2D</span>
+<span class="work-tag">Logo</span></div>
+     <strong class="work-name">FORMA collection</strong>
+     <span class="work-meta">Five pieces. One room. Ten seconds.</span>
+   </div>
+  </a>
+<a class="work-card" href="/en/work/lujaika.html" data-featured data-project="lujaika" data-tags="3D Advertising">
+   <img loading="lazy" src="/images/poster-lujaika-2.webp" alt="">
+   <video loop muted playsinline preload="none" tabindex="-1" aria-hidden="true" src="/videos/preview/lujaika-2.mp4"></video>
+   <div class="work-overlay"><span class="duration">2 videos</span><div class="work-tags"><span class="work-tag">3D</span>
+<span class="work-tag">Advertising</span></div>
+     <strong class="work-name">Lujaika Tennis Club</strong>
+     <span class="work-meta">Two 21-second spots. Pure animation and motion over live action.</span>
+   </div>
+  </a>
+<a class="work-card" href="/en/work/vladcon-expoforum.html" data-featured data-project="vladcon-expoforum" data-tags="3D AI LED">
+   <img loading="lazy" src="/images/vladcon-poster.webp" alt="">
+   <video loop muted playsinline preload="none" tabindex="-1" aria-hidden="true" src="/videos/preview/vladcon-go.mp4"></video>
+   <div class="work-overlay"><span class="duration">00:31</span><div class="work-tags"><span class="work-tag">3D</span>
+<span class="work-tag">AI</span>
+<span class="work-tag">LED screens</span></div>
+     <strong class="work-name">VLADKON at Expoforum</strong>
+     <span class="work-meta">A series of films for ultra-wide and vertical LED screens.</span>
+   </div>
+  </a>
+<a class="work-card" href="/en/work/cognac-crimea.html" data-project="cognac-crimea" data-tags="AI Advertising">
+   <img loading="lazy" src="/images/poster-cognac-crimea.webp" alt="">
+   <video loop muted playsinline preload="none" tabindex="-1" aria-hidden="true" src="/videos/preview/cognac-crimea.mp4"></video>
+   <div class="work-overlay"><span class="duration">2 videos</span><div class="work-tags"><span class="work-tag">AI</span>
+<span class="work-tag">Advertising</span></div>
+     <strong class="work-name">The warmth remains</strong>
+     <span class="work-meta">Two stories of sunsets, vineyards and light in a glass.</span>
+   </div>
+  </a>
+<a class="work-card" href="/en/work/culture-cube.html" data-project="culture-cube" data-tags="3D Logo Branding">
+   <img loading="lazy" src="/images/poster-culture-cube.webp" alt="">
+   <video loop muted playsinline preload="none" tabindex="-1" aria-hidden="true" src="/videos/preview/culture-cube.mp4"></video>
+   <div class="work-overlay"><span class="duration">00:11</span><div class="work-tags"><span class="work-tag">3D</span>
+<span class="work-tag">Logo</span>
+<span class="work-tag">Branding</span></div>
+     <strong class="work-name">НФЛ logo reveal</strong>
+     <span class="work-meta">A new identity through traditional Russian folk art.</span>
+   </div>
+  </a>
+<a class="work-card" href="/en/work/schools.html" data-project="schools" data-tags="AI">
+   <img loading="lazy" src="/images/poster-schools.webp" alt="">
+   <video loop muted playsinline preload="none" tabindex="-1" aria-hidden="true" src="/videos/preview/schools.mp4"></video>
+   <div class="work-overlay"><span class="duration">00:39</span><div class="work-tags"><span class="work-tag">AI</span></div>
+     <strong class="work-name">Private schools in St Petersburg</strong>
+     <span class="work-meta">39 seconds in one day, starting with just a script.</span>
+   </div>
+  </a>
+<a class="work-card" href="/en/work/shtab-ui.html" data-project="shtab-ui" data-tags="UI-motion">
+   <img loading="lazy" src="/images/shtab-1.webp" alt="">
+   <video loop muted playsinline preload="none" tabindex="-1" aria-hidden="true" src="/videos/preview/shtab.mp4"></video>
+   <div class="work-overlay"><span class="duration">4 videos</span><div class="work-tags"><span class="work-tag">UI-motion</span></div>
+     <strong class="work-name">Shtab interface</strong>
+     <span class="work-meta">From a discussion on a task card to a team report.</span>
+   </div>
+  </a>
+<a class="work-card" href="/en/work/rskg.html" data-project="rskg" data-tags="2D Branding">
+   <img loading="lazy" src="/images/poster-rskg-cards.webp" alt="">
+   <video loop muted playsinline preload="none" tabindex="-1" aria-hidden="true" src="/videos/preview/rskg-cards.mp4"></video>
+   <div class="work-overlay"><span class="duration">7 videos</span><div class="work-tags"><span class="work-tag">2D</span>
+<span class="work-tag">Branding</span></div>
+     <strong class="work-name">RSKG race graphics</strong>
+     <span class="work-meta">Driver profiles and results from six race weekends.</span>
+   </div>
+  </a>
+<a class="work-card" href="/en/work/vladcon-stand.html" data-project="vladcon-stand" data-tags="2D LED">
+   <img loading="lazy" src="/images/vladcon-stand-poster.webp" alt="">
+   <video loop muted playsinline preload="none" tabindex="-1" aria-hidden="true" src="/videos/preview/vladcon-stand.mp4"></video>
+   <div class="work-overlay"><span class="duration">03:00</span><div class="work-tags"><span class="work-tag">2D</span>
+<span class="work-tag">LED screens</span></div>
+     <strong class="work-name">VLADKON exhibition stand</strong>
+     <span class="work-meta">A seamless three-minute loop for an interactive stand.</span>
+   </div>
+  </a>
+<a class="work-card" href="/en/work/kittys-best-ai.html" data-project="kittys-best-ai" data-tags="AI Advertising">
+   <img loading="lazy" src="/images/kittys-best-poster.webp" alt="">
+   <video loop muted playsinline preload="none" tabindex="-1" aria-hidden="true" src="/videos/preview/kittys-best.mp4"></video>
+   <div class="work-overlay"><span class="duration">00:29</span><div class="work-tags"><span class="work-tag">AI</span>
+<span class="work-tag">Advertising</span></div>
+     <strong class="work-name">Kitty’s Best</strong>
+     <span class="work-meta">A personal advertising concept made with Kling 2.5.</span>
+   </div>
+  </a></div>
+  </section>
+  <section class="about" id="about">
+    <div class="about-media"><img class="about-photo" src="/images/about.webp" alt="Arseniy Repin, motion designer" loading="lazy"><div class="about-frame"></div></div>
+    <div>
+      <h2 class="section-title">About <span class="italic">me</span></h2>
+      <p class="about-p">I’m Arseniy, a motion designer based in St Petersburg. I started in video editing and gradually fell in love with graphics. I’ve worked in animation since 2021.</p>
+<p class="about-p">I enjoy learning new tools. In my spare time I play guitar and go to the banya.</p>
+      <div class="about-actions"><a class="btn btn-primary" href="/cv-en.pdf?v=6.2" download>Download CV</a>
+        <a class="btn btn-ghost watch" href="/en/work/showreel-2025.html">Watch showreel</a>
+      </div>
+    </div>
+  </section>
+  <section class="process" id="process">
+    <div class="section-head"><h2 class="section-title">How I <span class="italic">work</span></h2></div>
+    <ol class="process-steps"><li class="process-step"><h3>Brief</h3><p>We discuss the audience, objective, format, deadline and budget.</p></li>
+<li class="process-step"><h3>Script & storyboard</h3><p>I break the story into scenes and share key frames so we can agree on the visual direction.</p></li>
+<li class="process-step"><h3>Production</h3><p>I animate the scenes and share a rough cut while details are still easy to change.</p></li>
+<li class="process-step"><h3>Delivery & versions</h3><p>I apply the agreed revisions and deliver files tailored to each screen and platform.</p></li></ol>
+    <div class="services"><span class="service-pill">Streaming & media</span>
+<span class="service-pill">Startups & products</span>
+<span class="service-pill">Agencies & brands</span>
+<span class="service-pill">Social & advertising</span></div>
+  </section>
+  <section class="skills" id="skills">
+    <h2 class="section-title center">Tools <span class="italic">& skills</span></h2>
+    <div class="marquee-wrap"><button class="pause ticker-pause" hidden aria-label="Pause scrolling tools"></button>
+    <div class="marquee"><div class="marquee-track"><div><span>After Effects</span>
+<span>Kling</span>
+<span>Blender</span>
+<span>Nuke</span>
+<span>AI</span>
+<span>Premiere Pro</span>
+<span>Figma</span>
+<span>ComfyUI</span>
+<span>Cavalry</span></div>
+<div aria-hidden="true"><span>After Effects</span>
+<span>Kling</span>
+<span>Blender</span>
+<span>Nuke</span>
+<span>AI</span>
+<span>Premiere Pro</span>
+<span>Figma</span>
+<span>ComfyUI</span>
+<span>Cavalry</span></div></div></div></div>
+  </section>
+  </main>
+  <footer class="contact" id="contact">
+    <h2 class="contact-title">Got a project? <br><span class="italic">Let's bring it to life.</span></h2>
+    <div class="contact-grid">
+      <div class="contact-direct"><p class="contact-status"><i class="pulse"></i>Available for new projects</p>
+        <a class="contact-email" href="mailto:hello@arsiistr.ru">hello@arsiistr.ru</a>
+        <a class="btn btn-primary" href="https://t.me/arsiiistr">Message on Telegram</a>
+        <div class="contact-socials"><a href="https://www.behance.net/aerepin35e2">Behance</a><a href="https://vimeo.com/user107472011">Vimeo</a><a href="https://www.instagram.com/arsiistr/">Instagram</a></div>
+      </div>
+      <form class="contact-form" action="https://t.me/arsiiistr" target="_blank" rel="noopener">
+        <label><span>Name</span><input id="who" autocomplete="name" maxlength="60" placeholder="How should I address you" required></label>
+        <label><span>Brief</span><textarea rows="3" maxlength="650" name="text" placeholder="What needs to be done, for which brand, and by when" required></textarea></label>
+        <label><span>Budget</span><select><option>Not defined</option>
+<option>up to 50 000 ₽</option>
+<option>50 000 – 150 000 ₽</option>
+<option>150 000 – 400 000 ₽</option>
+<option>over 400 000 ₽</option></select></label>
+        <button class="btn btn-primary">Continue in Telegram</button><p class="form-note">Review your draft in Telegram and press Send.</p>
+      </form>
+    </div><div class="footer-bottom"><span>© 2026 Arseniy Repin</span><a href="#">Back to top</a></div>
+  </footer>
+<div class="cursor-dot" aria-hidden="true"></div><div class="cursor-outline" aria-hidden="true"></div>
+</body></html>
